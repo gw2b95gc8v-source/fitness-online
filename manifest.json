@@ -1,7 +1,7 @@
 {
   "name": "Fitness Online",
   "short_name": "Fitness",
-  "description": "Dein persönlicher Fitness-Tracker",
+  "description": "Dein persönliches Trainingssystem",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

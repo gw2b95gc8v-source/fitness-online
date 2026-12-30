@@ -1,76 +1,37 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101416">
-  <meta name="description" content="Dein persönlicher Fitness-Tracker. Train. Track. Improve.">
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <title>Fitness Online</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101416"><meta name="description" content="Fitness Online – dein Trainingssystem">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="styles.css">
+<title>Fitness Online</title>
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar">
-      <a class="brand" href="#dashboard"><span class="brand-mark">F</span><span>FITNESS<span class="accent">ONLINE</span><small>TRAIN. TRACK. IMPROVE.</small></span></a>
-      <nav id="sideNav" aria-label="Hauptnavigation">
-        <button class="nav-link active" data-page="dashboard"><span>⌂</span> Dashboard</button>
-        <button class="nav-link" data-page="training"><span>🏋</span> Training</button>
-        <button class="nav-link" data-page="exercises"><span>▤</span> Übungen</button>
-        <button class="nav-link" data-page="nutrition"><span>◉</span> Ernährung</button>
-        <button class="nav-link" data-page="diary"><span>☷</span> Trainingstagebuch</button>
-        <button class="nav-link" data-page="stats"><span>▥</span> Statistiken</button>
-        <button class="nav-link" data-page="body"><span>♙</span> Körpertracking</button>
-        <button class="nav-link" data-page="calendar"><span>▦</span> Kalender</button>
-        <button class="nav-link" data-page="timer"><span>◷</span> Pausentimer</button>
-        <button class="nav-link" data-page="coach"><span>✦</span> KI-Trainingsplaner</button>
-      </nav>
-      <div class="sidebar-foot"><span class="status-dot"></span> Deine Daten bleiben zunächst auf diesem Gerät.</div>
-    </aside>
-
-    <main class="main">
-      <header class="topbar">
-        <button class="mobile-brand" data-page="dashboard"><span class="brand-mark">F</span> FITNESS ONLINE</button>
-        <div class="topbar-right"><span class="today-label" id="todayLabel"></span><span class="avatar">FO</span></div>
-      </header>
-      <div class="content" id="content">
-        <section class="welcome">
-          <div><p class="eyebrow">DEIN FITNESS-COCKPIT</p><h1>Willkommen zurück.</h1><p class="muted">Jeder Fortschritt beginnt mit dem nächsten Schritt.</p></div>
-          <button class="primary-btn" data-page="training">＋ Training starten</button>
-        </section>
-        <section class="stat-grid">
-          <article class="stat-card"><span class="stat-label">Trainings diese Woche</span><strong id="weekCount">0</strong><span class="stat-foot">Dein Wochenfortschritt</span></article>
-          <article class="stat-card"><span class="stat-label">Trainingsminuten</span><strong id="weekMinutes">0</strong><span class="stat-foot">Diese Woche erfasst</span></article>
-          <article class="stat-card"><span class="stat-label">Aktuelles Gewicht</span><strong id="weightValue">– <small>kg</small></strong><span class="stat-foot">Im Körpertracking</span></article>
-          <article class="stat-card accent-card"><span class="stat-label">Dein nächster Schritt</span><strong class="small-strong">Dranbleiben.</strong><span class="stat-foot">Konstanz schlägt Perfektion.</span></article>
-        </section>
-        <section class="dashboard-grid">
-          <article class="panel">
-            <div class="panel-heading"><div><p class="eyebrow">SCHNELLSTART</p><h2>Was steht heute an?</h2></div><span class="pill">V1.0</span></div>
-            <div class="quick-actions">
-              <button class="quick-action" data-page="training"><span class="quick-icon">🏋️</span><b>Training erfassen</b><small>Ein Workout starten</small></button>
-              <button class="quick-action" data-page="nutrition"><span class="quick-icon">🥗</span><b>Mahlzeit eintragen</b><small>Ernährung dokumentieren</small></button>
-              <button class="quick-action" data-page="body"><span class="quick-icon">⚖️</span><b>Gewicht eintragen</b><small>Fortschritt festhalten</small></button>
-              <button class="quick-action" data-page="timer"><span class="quick-icon">⏱️</span><b>Pausentimer</b><small>Erholung im Blick</small></button>
-            </div>
-          </article>
-          <article class="panel">
-            <div class="panel-heading"><div><p class="eyebrow">LETZTE AKTIVITÄTEN</p><h2>Dein Verlauf</h2></div><button class="text-btn" data-page="diary">Alle ansehen →</button></div>
-            <div id="recentList" class="empty-state">Noch keine Aktivitäten. Erfasse dein erstes Training!</div>
-          </article>
-        </section>
-        <section class="panel launch-note"><span class="launch-icon">✦</span><div><h3>Dein Neustart beginnt hier.</h3><p class="muted">Diese erste Version ist das Fundament. Deine Einträge werden lokal in diesem Browser gespeichert. Die Synchronisierung zwischen iPhone und Laptop ergänzen wir im nächsten Entwicklungsschritt.</p></div></section>
-      </div>
-    </main>
-  </div>
-  <nav class="mobile-nav" aria-label="Mobile Navigation">
-    <button class="active" data-page="dashboard"><span>⌂</span><small>Start</small></button>
-    <button data-page="training"><span>🏋</span><small>Training</small></button>
-    <button data-page="diary"><span>☷</span><small>Tagebuch</small></button>
-    <button data-page="stats"><span>▥</span><small>Stats</small></button>
-    <button data-page="body"><span>♙</span><small>Körper</small></button>
-  </nav>
-  <script src="app.js"></script>
-</body>
-</html>
+<div class="layout">
+<aside class="sidebar">
+ <a class="brand" href="#dashboard"><span class="logo">F</span><span>FITNESS<span class="accent">ONLINE</span><small>TRAIN. TRACK. IMPROVE.</small></span></a>
+ <nav id="sideNav">
+  <button class="nav active" data-page="dashboard">⌂ <span>Dashboard</span></button>
+  <button class="nav" data-page="plans">▣ <span>Trainingspläne</span></button>
+  <button class="nav" data-page="workout">＋ <span>Training starten</span></button>
+  <button class="nav" data-page="exercises">▤ <span>Übungsbibliothek</span></button>
+  <button class="nav" data-page="diary">☷ <span>Trainingstagebuch</span></button>
+  <button class="nav" data-page="stats">▥ <span>Statistiken</span></button>
+  <button class="nav" data-page="timer">◷ <span>Pausentimer</span></button>
+ </nav>
+ <div class="side-note"><i></i> Deine Daten werden lokal in diesem Browser gespeichert.</div>
+</aside>
+<main class="main">
+ <header class="topbar"><button class="mobile-brand" data-page="dashboard"><span class="logo">F</span> FITNESS ONLINE</button><span id="today"></span><span class="avatar">FO</span></header>
+ <div class="content" id="content"></div>
+</main>
+</div>
+<nav class="mobile-nav">
+ <button class="active" data-page="dashboard"><b>⌂</b><small>Start</small></button>
+ <button data-page="plans"><b>▣</b><small>Pläne</small></button>
+ <button data-page="workout"><b>＋</b><small>Training</small></button>
+ <button data-page="diary"><b>☷</b><small>Tagebuch</small></button>
+ <button data-page="exercises"><b>▤</b><small>Übungen</small></button>
+</nav>
+<script src="app.js"></script>
+</body></html>

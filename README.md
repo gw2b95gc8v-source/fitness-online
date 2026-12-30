@@ -1,23 +1,26 @@
-# Fitness Online V1.0
+# Fitness Online V1.1
 
-Dark-themed Progressive Web App starter for iPhone and Windows.
+Dark PWA fitness tracker for iPhone and desktop.
 
-## Run locally
-Open `index.html` in a browser. For PWA/offline testing, serve the folder over localhost or publish it with GitHub Pages.
+## Publish update to GitHub Pages
+1. Download and extract this ZIP.
+2. Open the existing `fitness-online` repository.
+3. Choose **Add file → Upload files**.
+4. Upload the contents of this folder to the repository root, replacing files with the same names.
+5. Commit changes to `main`.
+6. Wait for the GitHub Pages deployment to finish.
 
-## Publish with GitHub Pages
-1. Create a new public repository named `fitness-online`.
-2. Upload all files and folders from this project to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then Save.
-6. Wait for the deployment URL shown on the Pages screen.
+## Features
+- 3-day plan: upper body, lower body/core, full body
+- Gym and home exercise variants
+- Exercise library with muscle groups and technique notes
+- Workout session logging: reps, weight, completed sets, notes
+- Training diary and basic statistics
+- Rest timer
+- JSON backup export/import
 
-## Install on iPhone
-Open the published URL in Safari → Share → Add to Home Screen.
+## Data storage
+Entries are stored in the browser's localStorage on the current device. This version does not sync between iPhone and PC. Export backups regularly. Supabase cloud sync is planned as a separate step.
 
-## Data
-Workout, meal, and body entries are stored in browser localStorage on the device/browser. This first version does not sync data between devices. Cloud sync will be added in a later version with a backend such as Supabase.
-
-## Notes
-This is an original starter app and not a copy of Fitness Online's proprietary code, branding, or assets. Google Fonts requires internet access; the app's core UI and data entry work without it after loading.
+## Training note
+This is a general beginner-friendly template, not individual medical advice. Choose loads you can perform with controlled technique, progress gradually, and stop if an exercise causes pain.
