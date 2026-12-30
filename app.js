@@ -30,7 +30,7 @@ function readDB(){try{return {...DEFAULT,...JSON.parse(localStorage.getItem(KEY)
 function save(){localStorage.setItem(KEY,JSON.stringify(db))}
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function dateDE(s){return new Intl.DateTimeFormat("de-DE",{dateStyle:"medium"}).format(new Date(s+"T12:00:00"))}
-function today(){return new Date().toISOString().slice(0,10)}
+function today(){let d=new Date();let y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,"0"),day=String(d.getDate()).padStart(2,"0");return `${y}-${m}-${day}`}
 function weekStart(){let d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d}
 function go(page){document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===page));location.hash=page;render(page)}
 function hero(kicker,title,sub,button=""){return `<section class="hero"><div><p class="eyebrow">${kicker}</p><h1>${title}</h1><p class="muted">${sub}</p></div>${button}</section>`}
